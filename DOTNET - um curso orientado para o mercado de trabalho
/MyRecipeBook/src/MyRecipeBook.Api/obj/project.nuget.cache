@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "mMgLeebzr0w=",
+  "success": true,
+  "projectFilePath": "/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho\n/MyRecipeBook/src/MyRecipeBook.Api/MyRecipeBook.Api.csproj",
+  "expectedPackageFiles": [
+    "/home/caioba/.nuget/packages/microsoft.aspnetcore.openapi/10.0.15/microsoft.aspnetcore.openapi.10.0.15.nupkg.sha512",
+    "/home/caioba/.nuget/packages/microsoft.extensions.apidescription.server/10.0.0/microsoft.extensions.apidescription.server.10.0.0.nupkg.sha512",
+    "/home/caioba/.nuget/packages/microsoft.openapi/2.13.0/microsoft.openapi.2.13.0.nupkg.sha512",
+    "/home/caioba/.nuget/packages/swashbuckle.aspnetcore/10.1.4/swashbuckle.aspnetcore.10.1.4.nupkg.sha512",
+    "/home/caioba/.nuget/packages/swashbuckle.aspnetcore.swagger/10.1.4/swashbuckle.aspnetcore.swagger.10.1.4.nupkg.sha512",
+    "/home/caioba/.nuget/packages/swashbuckle.aspnetcore.swaggergen/10.1.4/swashbuckle.aspnetcore.swaggergen.10.1.4.nupkg.sha512",
+    "/home/caioba/.nuget/packages/swashbuckle.aspnetcore.swaggerui/10.1.4/swashbuckle.aspnetcore.swaggerui.10.1.4.nupkg.sha512"
+  ],
+  "logs": []
+}

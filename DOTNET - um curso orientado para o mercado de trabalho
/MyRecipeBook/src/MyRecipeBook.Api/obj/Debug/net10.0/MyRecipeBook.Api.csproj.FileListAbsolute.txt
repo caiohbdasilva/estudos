@@ -1,0 +1,112 @@
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/appsettings.Development.json
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/appsettings.json
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/MyRecipeBook.Api.staticwebassets.endpoints.json
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/MyRecipeBook.Api
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/MyRecipeBook.Api.deps.json
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/MyRecipeBook.Api.runtimeconfig.json
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/MyRecipeBook.Api.dll
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/MyRecipeBook.Api.pdb
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/Microsoft.AspNetCore.OpenApi.dll
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/Microsoft.OpenApi.dll
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.csproj.AssemblyReference.cache
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/rpswa.dswa.cache.json
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.GeneratedMSBuildEditorConfig.editorconfig
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.AssemblyInfoInputs.cache
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.AssemblyInfo.cs
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.csproj.CoreCompileInputs.cache
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.MvcApplicationPartsAssemblyInfo.cs
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.MvcApplicationPartsAssemblyInfo.cache
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.sourcelink.json
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/scopedcss/bundle/MyRecipeBook.Api.styles.css
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/staticwebassets.build.json
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/staticwebassets.build.json.cache
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/staticwebassets.development.json
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/swae.build.ex.cache
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipe.5B73B54D.Up2Date
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.dll
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/refint/MyRecipeBook.Api.dll
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.pdb
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.genruntimeconfig.cache
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/ref/MyRecipeBook.Api.dll
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/Swashbuckle.AspNetCore.Swagger.dll
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/appsettings.Development.json
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/appsettings.json
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/MyRecipeBook.Api.staticwebassets.endpoints.json
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/MyRecipeBook.Api
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/MyRecipeBook.Api.deps.json
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/MyRecipeBook.Api.runtimeconfig.json
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/MyRecipeBook.Api.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/MyRecipeBook.Api.pdb
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/Microsoft.AspNetCore.OpenApi.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/Microsoft.OpenApi.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.csproj.AssemblyReference.cache
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/rpswa.dswa.cache.json
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.GeneratedMSBuildEditorConfig.editorconfig
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.AssemblyInfoInputs.cache
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.AssemblyInfo.cs
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.csproj.CoreCompileInputs.cache
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.MvcApplicationPartsAssemblyInfo.cs
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.MvcApplicationPartsAssemblyInfo.cache
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.sourcelink.json
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/scopedcss/bundle/MyRecipeBook.Api.styles.css
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/staticwebassets.build.json
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/staticwebassets.build.json.cache
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/staticwebassets.development.json
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/swae.build.ex.cache
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipe.5B73B54D.Up2Date
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/refint/MyRecipeBook.Api.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.pdb
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/MyRecipeBook.Api.genruntimeconfig.cache
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho
+/MyRecipeBook/src/MyRecipeBook.Api/obj/Debug/net10.0/ref/MyRecipeBook.Api.dll
