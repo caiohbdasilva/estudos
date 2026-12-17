@@ -38,3 +38,50 @@ h2{
 #algum-titulo{
     border-bottom: 4px solid black;
 }
+
+/* Nome de cores */
+.color-name{
+    color: crimson
+}
+
+/* Hex */
+.hex{
+    color: #55A398
+}
+
+.hex-2{
+    color: #FFB759;
+}
+
+/* Hex simplificados */
+
+.simple-hex{
+    color: #333
+}
+
+.simple-hex-2{
+    color: #A5F
+}
+
+/* RGB */
+
+.rgb{
+    color:rgb(255,0,0);
+}
+
+.mixed-rgb{
+    color: rgb(153, 12, 122);
+}
+
+/* RGBa */
+.rgba{
+    color:rgba(200, 199, 45, 0.3)
+}
+
+/* HSL */
+.hsl{
+    color: hsl(100, 20%, 50%)
+}
+.hsl-2{
+    color: hsl(201, 44%, 60%)
+}

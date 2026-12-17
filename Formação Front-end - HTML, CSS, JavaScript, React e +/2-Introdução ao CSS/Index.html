@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <!-- 3 - Internal CSS -->
+    <style>
+        p {
+            color: coral;
+            font-size: 40px;
+        }
+    </style>
+    <!-- 4 - External CSS -->
+    <!-- CSS : Cascade Style Sheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lists.css">
+</head>
+
+<body>
+    <!-- 1 - Inline CSS -->
+     <h1 style="color: blue">Mudar a cor com o inline</h1>
+
+    <!-- 2 - Multiplas regras -->
+     <h1 style="color: purple; font-size: 40px; border-bottom: 1px solid red;">Mudar cor e tamanho da fonte</h1>
+
+    <!-- 3 - Internal CSS -->
+     <p>Eu fui estilizado pelo Internal</p>
+
+    <!-- 4 - External CSS -->
+     <h3>Meu título vermelho</h3>
+
+    <!-- 5 - Ordem do CSS -->
+     <p style="color: red;">Ordem do CSS</p>
+     <p>Ordem do CSS 2</p>
+    
+    <!-- 6 - Múltiplos CSS -->
+     <ul>
+        <li>Banana</li>
+        <li>Maça</li>
+        <li>Abacate</li>
+     </ul>
+    <!-- 8 - Classes -->
+     <p class="paragraph">Algum texto</p>
+     <p class="paragraph">Algum texto 2</p>
+     <p class="paragraph">Algum texto 3</p>
+
+    <!-- 9 - ID's -->
+     <h1 id="exclusive-title">Título Exclusivo(Id)</h1>
+
+    <!-- 10 - Ordem do CSS (Multiplas Regras) -->
+     <h2 id="algum-titulo" class="titulo">Algum texto 1</h2>
+     <h2 class="titulo">Algum texto sem id</h2>
+     <h2>Algum texto 3 sem algum atributo</h2>
+
+    <!-- 11 - Nome de cor -->
+     <p class="color-name">Nome de cor - Crimson</p>
+    <!-- 12 - Headecimal -->
+     <p class="hex">Hexadecimal - #55A398</p>
+     <p class="hex-2">Hexadecimal 2 - #FFB759</p>
+    <!-- 13 - Mais sobre Hexadecimais -->
+     <p class="simple-hex">Hexadecimais simplificados - #333</p>
+     <p class="simple-hex-2">Hexadecimais simplificados - #A5F</p>
+
+    <!-- 14 - RGB -->
+     <p class="rgb">RGB - rgb(255,0,0)</p>
+     <p class="mixed-rgb">RGB - rgb(153, 12, 122)</p>
+    
+    <!-- 15 - RGBa -->
+     <p class="rgba">RGBa - Controla a opacidade da cor com a função alfa (rgba)</p>
+    
+    <!-- 16 - HSL -->
+     <p class="hsl">HSL - hue(Matiz),saturation(Saturação),lightness(Luminosidade)(100, 20%, 50%) </p>
+     <p class="hsl-2">HSL - (201, 44%, 60%)</p>
+
+
+    
+
+</body>
+
+</html>
