@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MyRecipeBook.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+436343c033bd04e6d9c7741588a629f6740a3583")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0fad8dc127bcc8dfbecd98acfe54f6c8bcb3657d")]
 [assembly: System.Reflection.AssemblyProductAttribute("MyRecipeBook.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MyRecipeBook.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
