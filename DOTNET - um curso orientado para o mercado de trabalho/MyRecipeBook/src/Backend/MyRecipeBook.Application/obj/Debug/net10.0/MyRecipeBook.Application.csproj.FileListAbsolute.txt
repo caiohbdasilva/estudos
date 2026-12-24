@@ -18,3 +18,5 @@
 /home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Backend/MyRecipeBook.Application/obj/Debug/net10.0/refint/MyRecipeBook.Application.dll
 /home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Backend/MyRecipeBook.Application/obj/Debug/net10.0/MyRecipeBook.Application.pdb
 /home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Backend/MyRecipeBook.Application/obj/Debug/net10.0/ref/MyRecipeBook.Application.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Backend/MyRecipeBook.Application/bin/Debug/net10.0/es/MyRecipeBook.Exception.resources.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Backend/MyRecipeBook.Application/bin/Debug/net10.0/pt-BR/MyRecipeBook.Exception.resources.dll

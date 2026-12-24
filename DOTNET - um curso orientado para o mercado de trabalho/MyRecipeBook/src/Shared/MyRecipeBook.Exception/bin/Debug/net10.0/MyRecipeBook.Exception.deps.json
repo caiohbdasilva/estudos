@@ -9,6 +9,14 @@
       "MyRecipeBook.Exception/1.0.0": {
         "runtime": {
           "MyRecipeBook.Exception.dll": {}
+        },
+        "resources": {
+          "es/MyRecipeBook.Exception.resources.dll": {
+            "locale": "es"
+          },
+          "pt-BR/MyRecipeBook.Exception.resources.dll": {
+            "locale": "pt-BR"
+          }
         }
       }
     }

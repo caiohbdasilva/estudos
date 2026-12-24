@@ -10,3 +10,13 @@
 /home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Shared/MyRecipeBook.Exception/obj/Debug/net10.0/refint/MyRecipeBook.Exception.dll
 /home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Shared/MyRecipeBook.Exception/obj/Debug/net10.0/MyRecipeBook.Exception.pdb
 /home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Shared/MyRecipeBook.Exception/obj/Debug/net10.0/ref/MyRecipeBook.Exception.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Shared/MyRecipeBook.Exception/bin/Debug/net10.0/es/MyRecipeBook.Exception.resources.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Shared/MyRecipeBook.Exception/bin/Debug/net10.0/pt-BR/MyRecipeBook.Exception.resources.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Shared/MyRecipeBook.Exception/obj/Debug/net10.0/MyRecipeBook.Exception.ResourceMessagesException.resources
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Shared/MyRecipeBook.Exception/obj/Debug/net10.0/MyRecipeBook.Exception.ResourceMessagesException.es.resources
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Shared/MyRecipeBook.Exception/obj/Debug/net10.0/MyRecipeBook.Exception.ResourceMessagesException.pt-BR.resources
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Shared/MyRecipeBook.Exception/obj/Debug/net10.0/MyRecipeBook.Exception.csproj.GenerateResource.cache
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Shared/MyRecipeBook.Exception/obj/Debug/net10.0/es/MyRecipeBook.Exception.resources.cs
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Shared/MyRecipeBook.Exception/obj/Debug/net10.0/es/MyRecipeBook.Exception.resources.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Shared/MyRecipeBook.Exception/obj/Debug/net10.0/pt-BR/MyRecipeBook.Exception.resources.cs
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Shared/MyRecipeBook.Exception/obj/Debug/net10.0/pt-BR/MyRecipeBook.Exception.resources.dll
