@@ -30,7 +30,7 @@
     <data name="VALIDATION_EMAIL_INVALID" xml:space="preserve">
         <value>Opa! O e-mail é inválido!</value>
     </data>
-    <data name="UKNOWN_ERROR" xml:space="preserve">
+    <data name="UNKNOWN_ERROR" xml:space="preserve">
         <value>Erro desconhecido.</value>
     </data>
 </root>

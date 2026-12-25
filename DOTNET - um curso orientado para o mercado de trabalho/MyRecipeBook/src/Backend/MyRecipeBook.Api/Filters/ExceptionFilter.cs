@@ -19,7 +19,7 @@ public class ExceptionFilter : IExceptionFilter
         else
         {
             context.HttpContext.Response.StatusCode = StatusCodes.Status500InternalServerError;
-            context.Result = new ObjectResult(new ResponseErrorJSON(ResourceMessagesException.UKNOWN_ERROR));
+            context.Result = new ObjectResult(new ResponseErrorJSON(ResourceMessagesException.UNKNOWN_ERROR));
 
         }
     }

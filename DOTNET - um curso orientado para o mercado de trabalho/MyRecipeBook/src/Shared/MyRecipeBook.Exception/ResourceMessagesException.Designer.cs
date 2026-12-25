@@ -69,9 +69,9 @@ namespace MyRecipeBook.Exception {
             }
         }
         
-        public static string UKNOWN_ERROR {
+        public static string UNKNOWN_ERROR {
             get {
-                return ResourceManager.GetString("UKNOWN_ERROR", resourceCulture);
+                return ResourceManager.GetString("UNKNOWN_ERROR", resourceCulture);
             }
         }
     }
