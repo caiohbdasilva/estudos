@@ -15,6 +15,27 @@
           }
         }
       },
+      "Mapster/10.1.0-pre04": {
+        "type": "package",
+        "dependencies": {
+          "Mapster.Core": "10.1.0-pre04"
+        },
+        "compile": {
+          "lib/net10.0/Mapster.dll": {}
+        },
+        "runtime": {
+          "lib/net10.0/Mapster.dll": {}
+        }
+      },
+      "Mapster.Core/10.1.0-pre04": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/Mapster.Core.dll": {}
+        },
+        "runtime": {
+          "lib/netstandard2.0/Mapster.Core.dll": {}
+        }
+      },
       "MyRecipeBook.Communication/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
@@ -63,6 +84,35 @@
         "lib/net8.0/FluentValidation.xml"
       ]
     },
+    "Mapster/10.1.0-pre04": {
+      "sha512": "jgCm5i49+t04PPl14Oc1u6fF9otUU4LdQ3a2u9PV+xbz6lKxLJ33+/hMJThUEMP+eKg1WfKJRAG0a29r+ue+dA==",
+      "type": "package",
+      "path": "mapster/10.1.0-pre04",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "icon.png",
+        "lib/net10.0/Mapster.dll",
+        "lib/net8.0/Mapster.dll",
+        "lib/net9.0/Mapster.dll",
+        "lib/netstandard2.0/Mapster.dll",
+        "mapster.10.1.0-pre04.nupkg.sha512",
+        "mapster.nuspec"
+      ]
+    },
+    "Mapster.Core/10.1.0-pre04": {
+      "sha512": "FNJi5VGPFj/ANJjiJ6Oxqnn5iGl6SAFnBwErBDdtuoS1M2w/YJIJpjjjxYnko0++8ptD6Zn9edeQV50Jqa2UMw==",
+      "type": "package",
+      "path": "mapster.core/10.1.0-pre04",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "icon.png",
+        "lib/netstandard2.0/Mapster.Core.dll",
+        "mapster.core.10.1.0-pre04.nupkg.sha512",
+        "mapster.core.nuspec"
+      ]
+    },
     "MyRecipeBook.Communication/1.0.0": {
       "type": "project",
       "path": "../../Shared/MyRecipeBook.Communication/MyRecipeBook.Communication.csproj",
@@ -82,6 +132,7 @@
   "projectFileDependencyGroups": {
     "net10.0": [
       "FluentValidation >= 12.2.0",
+      "Mapster >= 10.1.0-pre04",
       "MyRecipeBook.Communication >= 1.0.0",
       "MyRecipeBook.Domain >= 1.0.0",
       "MyRecipeBook.Exception >= 1.0.0"
@@ -145,6 +196,10 @@
           "FluentValidation": {
             "target": "Package",
             "version": "[12.2.0, )"
+          },
+          "Mapster": {
+            "target": "Package",
+            "version": "[10.1.0-pre04, )"
           }
         },
         "imports": [

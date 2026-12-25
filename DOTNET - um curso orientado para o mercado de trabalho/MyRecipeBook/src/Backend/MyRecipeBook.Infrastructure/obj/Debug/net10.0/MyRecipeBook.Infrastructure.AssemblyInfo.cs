@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MyRecipeBook.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c981a47d3da6da47b78aabcbbfe7674978a08c74")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+41fb0dede95a44237cd7e35ff68fb2c1af0ccda6")]
 [assembly: System.Reflection.AssemblyProductAttribute("MyRecipeBook.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MyRecipeBook.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

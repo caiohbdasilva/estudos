@@ -59,6 +59,10 @@
             "FluentValidation": {
               "target": "Package",
               "version": "[12.2.0, )"
+            },
+            "Mapster": {
+              "target": "Package",
+              "version": "[10.1.0-pre04, )"
             }
           },
           "imports": [
