@@ -50,5 +50,29 @@ namespace MyRecipeBook.Exception {
                 return ResourceManager.GetString("VALIDATION_NAME_REQUIRED", resourceCulture);
             }
         }
+        
+        internal static string VALIDATION_EMAIL_REQUIRED {
+            get {
+                return ResourceManager.GetString("VALIDATION_EMAIL_REQUIRED", resourceCulture);
+            }
+        }
+        
+        internal static string VALIDATION_PASSWORD_REQUIRED {
+            get {
+                return ResourceManager.GetString("VALIDATION_PASSWORD_REQUIRED", resourceCulture);
+            }
+        }
+        
+        internal static string VALIDATION_EMAIL_INVALID {
+            get {
+                return ResourceManager.GetString("VALIDATION_EMAIL_INVALID", resourceCulture);
+            }
+        }
+        
+        internal static string UKNOWN_ERROR {
+            get {
+                return ResourceManager.GetString("UKNOWN_ERROR", resourceCulture);
+            }
+        }
     }
 }
