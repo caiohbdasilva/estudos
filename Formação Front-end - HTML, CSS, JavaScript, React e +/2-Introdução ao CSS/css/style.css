@@ -366,3 +366,108 @@ h2{
 .invisible{
     display: none;
 }
+
+/* --------------Positions------------- */
+/* Static */
+.static{
+    position: static;
+    background-color: #00eaff;
+    width: 100px;
+    height: 100px;
+}
+
+/* Relative */
+.relative{
+    position: relative;
+    background-color: #4f8;
+    width: 100px;
+    height: 100px;
+    top: 100px;
+    left: 40px;
+}
+
+/* Absolute */
+.absolute{
+    position: absolute;
+    background-color: #845;
+    width: 100px;
+    height: 100px;
+    top: 2px;
+    right: 2px;
+}
+
+/* Relative + Absolute */
+.relative-container{
+    width: 300px;
+    height: 300px;
+    border: 1px solid tomato;
+    margin-top: 120px;
+    position: relative;
+}
+
+.absolute-1,
+.absolute-2{
+    width: 50px;
+    height: 50px;
+    background-color: #422;
+    position: absolute;
+}
+
+.absolute-1{
+    top: 10px;
+    left: 10px;
+}
+.absolute-2{
+    top: 50px;
+    left: 100px;
+}
+
+/* Fixed */
+.fixed{
+    width: 100px;
+    height: 100px;
+    border: 1px solid #399;
+    background-color: aqua;
+    margin-top: 120px;
+    position: fixed;
+    top:50px;
+    right: 100px;    
+}
+
+/* Sticky */
+.sticky{
+    width: 100px;
+    height: 100px;
+    border: 1px solid #422;
+    background-color: green;
+    margin-top: 120px;
+    position: sticky;
+    top: 10px; 
+}
+
+/* Z-Index */
+.absolute-3,
+.absolute-4,
+.absolute-5{
+    width: 50px;
+    height: 50px;
+    background-color: orangered;
+    position: absolute;
+}
+
+.absolute-3{
+    top: 0px;
+    left: 0px;
+    z-index: 3;
+}
+.absolute-4{
+    top: 10px;
+    left: 10px;
+    background-color: violet;
+    z-index: 2;
+}
+.absolute-3{
+    top: 20px;
+    left: 20px;
+    background-color: turquoise;
+}
