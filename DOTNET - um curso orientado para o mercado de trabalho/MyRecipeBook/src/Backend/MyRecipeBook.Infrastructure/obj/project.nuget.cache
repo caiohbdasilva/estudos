@@ -1,8 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "OZZFnbRhFUE=",
+  "dgSpecHash": "cRKGf+hgyuc=",
   "success": true,
   "projectFilePath": "/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Backend/MyRecipeBook.Infrastructure/MyRecipeBook.Infrastructure.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/home/caioba/.nuget/packages/konscious.security.cryptography.argon2/1.3.1/konscious.security.cryptography.argon2.1.3.1.nupkg.sha512",
+    "/home/caioba/.nuget/packages/konscious.security.cryptography.blake2/1.1.1/konscious.security.cryptography.blake2.1.1.1.nupkg.sha512"
+  ],
   "logs": []
 }

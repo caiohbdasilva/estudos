@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MyRecipeBook.Communication")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+41fb0dede95a44237cd7e35ff68fb2c1af0ccda6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+537445a5d319ffe1ab2f554446ed7f390a808366")]
 [assembly: System.Reflection.AssemblyProductAttribute("MyRecipeBook.Communication")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MyRecipeBook.Communication")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
