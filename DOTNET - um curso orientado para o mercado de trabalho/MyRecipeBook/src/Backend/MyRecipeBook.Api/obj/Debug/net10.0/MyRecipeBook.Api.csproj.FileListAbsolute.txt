@@ -86,3 +86,9 @@
 /home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Backend/MyRecipeBook.Api/bin/Debug/net10.0/FluentValidation.dll
 /home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Backend/MyRecipeBook.Api/bin/Debug/net10.0/es/MyRecipeBook.Exception.resources.dll
 /home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Backend/MyRecipeBook.Api/bin/Debug/net10.0/pt-BR/MyRecipeBook.Exception.resources.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Backend/MyRecipeBook.Api/bin/Debug/net10.0/Konscious.Security.Cryptography.Argon2.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Backend/MyRecipeBook.Api/bin/Debug/net10.0/Konscious.Security.Cryptography.Blake2.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Backend/MyRecipeBook.Api/bin/Debug/net10.0/Mapster.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Backend/MyRecipeBook.Api/bin/Debug/net10.0/Mapster.Core.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Backend/MyRecipeBook.Api/bin/Debug/net10.0/Microsoft.Extensions.DependencyInjection.dll
+/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Backend/MyRecipeBook.Api/bin/Debug/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll

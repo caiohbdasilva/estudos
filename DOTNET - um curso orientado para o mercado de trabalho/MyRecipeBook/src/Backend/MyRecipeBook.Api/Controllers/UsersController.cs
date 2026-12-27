@@ -11,10 +11,10 @@ namespace MyRecipeBook.Api.Controllers;
 public class UsersController : ControllerBase
 {
     [HttpPost]
-    public IActionResult Register([FromBody]RequestRegisterUserAccauntsJSON request)
+    public IActionResult Register(
+        [FromBody]RequestRegisterUserAccauntsJSON request, 
+        [FromServices] IRegisterUserAccountUseCase useCase)
     {
-            var useCase = new RegisterUserAccountUseCase();
-            
             useCase.Execute(request);
 
             return Created();

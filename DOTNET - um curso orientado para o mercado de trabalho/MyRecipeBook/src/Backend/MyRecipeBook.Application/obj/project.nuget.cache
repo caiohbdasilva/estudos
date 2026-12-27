@@ -1,12 +1,14 @@
 {
   "version": 2,
-  "dgSpecHash": "xFMZM7L/uq8=",
+  "dgSpecHash": "7kIR+D4wGkc=",
   "success": true,
   "projectFilePath": "/home/caioba/Documentos/estudos/DOTNET - um curso orientado para o mercado de trabalho/MyRecipeBook/src/Backend/MyRecipeBook.Application/MyRecipeBook.Application.csproj",
   "expectedPackageFiles": [
     "/home/caioba/.nuget/packages/fluentvalidation/12.2.0/fluentvalidation.12.2.0.nupkg.sha512",
     "/home/caioba/.nuget/packages/mapster/10.1.0-pre04/mapster.10.1.0-pre04.nupkg.sha512",
-    "/home/caioba/.nuget/packages/mapster.core/10.1.0-pre04/mapster.core.10.1.0-pre04.nupkg.sha512"
+    "/home/caioba/.nuget/packages/mapster.core/10.1.0-pre04/mapster.core.10.1.0-pre04.nupkg.sha512",
+    "/home/caioba/.nuget/packages/microsoft.extensions.dependencyinjection/11.0.1/microsoft.extensions.dependencyinjection.11.0.1.nupkg.sha512",
+    "/home/caioba/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/11.0.1/microsoft.extensions.dependencyinjection.abstractions.11.0.1.nupkg.sha512"
   ],
   "logs": []
 }

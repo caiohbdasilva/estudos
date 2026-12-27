@@ -63,6 +63,10 @@
             "Mapster": {
               "target": "Package",
               "version": "[10.1.0-pre04, )"
+            },
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[11.0.1, )"
             }
           },
           "imports": [
