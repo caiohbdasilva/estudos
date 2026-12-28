@@ -1,0 +1,179 @@
+body{
+    padding-bottom: 5000px;
+}
+
+/* flex */
+.flex{
+    display: flex;
+    background-color: aquamarine;
+    margin-bottom: 20px;
+}
+
+/* Flex direction / Layout em coluna */
+.flex-column{
+    display: flex;
+    background-color: blue;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+/* Flex Wrap */
+.wrap{
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+.box{
+    height: 40px;
+    width: 33%;
+    border: 1px solid red;
+}
+
+/* Justify Content / Posicionamento de conteúdo(Horizontal) */
+.center,
+.space-arround,
+.space-between,
+.end{
+    display: flex;
+    margin-bottom: 20px;
+}
+.center .box,
+.space-arround .box,
+.space-between .box,
+.end .box{
+    width: 50px;
+}
+
+.center{
+    justify-content: center;
+}
+.space-arround{
+    justify-content: space-around;
+}
+.space-between{
+    justify-content: space-between;
+}
+.end{
+    justify-content: end;
+}
+
+/* Align items / Posicionamento de conteúdo(Vertical) */
+.align-center,
+.stretch,
+.flex-end{
+    display: flex;
+    margin-bottom: 20px;
+    height: 200px;
+    border: 1px solid blue;
+}
+.align-center .box,
+.stretch .box,
+.flex-end .box{
+    width: 50px;
+}
+
+
+.align-center{
+    align-items:center
+}
+.stretch{
+    align-items: stretch;
+}
+.flex-end{
+    align-items: flex-end;
+}
+
+.stretch .box{
+    height: auto;
+}
+
+/* gap */
+.gap{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    border: 1px solid black;
+    gap: 10px;
+}
+.gap .box{
+    width: 32%;
+}
+
+/* Order */
+.order{
+    display: flex;
+}
+#um{
+    order: 1;
+}
+#dois{
+    order: 2;
+}
+#tres{
+    order: 3;
+}
+
+/* Grow */
+.grow{
+    display: flex;
+}
+.grow .box{
+    flex: 1;
+}
+.grow .big{
+    flex: 2;
+}
+
+/* Basis */
+.basis{
+    display: flex;
+}
+.basis .box{
+    flex-basis: 20px;
+}
+.basis .big{
+    flex-basis: 50px;
+    flex-grow: 1;
+}
+
+/* Shrink */
+.shrink{
+    display: flex;
+}
+.shrink .box{
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 250px;
+    width: auto;
+}
+.shrink .small{
+    flex-shrink: 2;
+}
+
+/* Flex shorthand (grow, shrink, basis) */
+.flex-shorthand{
+    display: flex;
+}
+.flex-shorthand .box{
+    width: auto;
+    flex: 1 1 50px;
+}
+
+.flex-shorthand .different{
+    flex: 3 1 400px;
+}
+
+/* Auto alinhamento / align-self */
+
+.auto-aligment{
+    height: 300px;
+    display: flex;
+    align-items: end;
+    border: 1px solid purple;
+}
+
+.auto-aligment .different{
+    align-self: center;
+}
+
+
