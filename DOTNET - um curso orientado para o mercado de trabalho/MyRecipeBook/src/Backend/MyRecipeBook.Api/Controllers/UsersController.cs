@@ -5,7 +5,7 @@ using MyRecipeBook.Exception.ExceptionsBase;
 
 namespace MyRecipeBook.Api.Controllers;
 
-[Route("api/[controller]")]
+[Route("[controller]")]
 [ApiController]
 
 public class UsersController : ControllerBase
