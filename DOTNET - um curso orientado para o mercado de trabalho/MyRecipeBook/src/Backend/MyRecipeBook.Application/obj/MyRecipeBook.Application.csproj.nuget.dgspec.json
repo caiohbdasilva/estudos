@@ -64,6 +64,10 @@
               "target": "Package",
               "version": "[10.1.0-pre04, )"
             },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[10.0.5, )"
+            },
             "Microsoft.Extensions.DependencyInjection": {
               "target": "Package",
               "version": "[11.0.1, )"

@@ -392,6 +392,10 @@
             "Microsoft.Extensions.DependencyInjection": {
               "target": "Package",
               "version": "[11.0.1, )"
+            },
+            "MySql.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[10.0.1, )"
             }
           },
           "imports": [

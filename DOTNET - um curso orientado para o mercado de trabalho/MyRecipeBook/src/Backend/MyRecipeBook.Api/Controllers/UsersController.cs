@@ -11,12 +11,12 @@ namespace MyRecipeBook.Api.Controllers;
 public class UsersController : ControllerBase
 {
     [HttpPost]
-    public IActionResult Register(
+    public async Task<IActionResult> Register(
         [FromBody]RequestRegisterUserAccauntsJSON request, 
         [FromServices] IRegisterUserAccountUseCase useCase)
     {
-            useCase.Execute(request);
+            await useCase.Execute(request);
 
-            return Created();
+            return Ok();
     }
 }
