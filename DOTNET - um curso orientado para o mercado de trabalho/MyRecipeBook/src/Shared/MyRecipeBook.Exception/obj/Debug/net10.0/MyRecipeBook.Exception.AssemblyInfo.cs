@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MyRecipeBook.Exception")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+17886c561f67c78464877e4b1e680f6bcfee4e46")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ce94181d68b3fb3a6ae125e34158ae38d5f03276")]
 [assembly: System.Reflection.AssemblyProductAttribute("MyRecipeBook.Exception")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MyRecipeBook.Exception")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
