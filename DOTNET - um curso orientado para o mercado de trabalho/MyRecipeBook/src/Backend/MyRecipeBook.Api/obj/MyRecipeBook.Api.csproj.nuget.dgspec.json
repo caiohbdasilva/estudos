@@ -1259,6 +1259,10 @@
               "target": "Package",
               "version": "[8.0.1, )"
             },
+            "FluentMigrator.Runner": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            },
             "Konscious.Security.Cryptography.Argon2": {
               "target": "Package",
               "version": "[1.3.1, )"
