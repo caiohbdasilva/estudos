@@ -74,5 +74,11 @@ namespace MyRecipeBook.Exception {
                 return ResourceManager.GetString("UNKNOWN_ERROR", resourceCulture);
             }
         }
+        
+        internal static string VALIDATION_EMAIL_ALREADY_EXIST {
+            get {
+                return ResourceManager.GetString("VALIDATION_EMAIL_ALREADY_EXIST", resourceCulture);
+            }
+        }
     }
 }

@@ -1,9 +1,10 @@
+using Microsoft.EntityFrameworkCore;
 using MyRecipeBook.Domain.Entities;
 using MyRecipeBook.Domain.Repositories.User;
 
 namespace MyRecipeBook.Infrastructure.DataAccess.Repositories;
 
-internal sealed class UserRepository : IUserWriteOnlyRepository
+internal sealed class UserRepository : IUserWriteOnlyRepository, IUserReadOnlyRepository
 {
     private readonly MyRecipeBookDbContext _dbContext;
     
@@ -13,4 +14,6 @@ internal sealed class UserRepository : IUserWriteOnlyRepository
     }
 
     public async Task Add(User user) => await _dbContext.Users.AddAsync(user);
+    public async Task<bool> ExistActiveUserWithEmail(string email) => await _dbContext.Users.AnyAsync(u=> 
+        u.Active && u.Email.Equals(email));
 }

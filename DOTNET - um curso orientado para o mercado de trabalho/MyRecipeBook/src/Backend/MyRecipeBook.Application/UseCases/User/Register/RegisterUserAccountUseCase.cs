@@ -1,9 +1,11 @@
+using FluentValidation.Results;
 using Mapster;
 using MyRecipeBook.Communication.Requests;
 using MyRecipeBook.Communication.Responses;
 using MyRecipeBook.Domain.Repositories;
 using MyRecipeBook.Domain.Repositories.User;
 using MyRecipeBook.Domain.Security.PasswordHashing;
+using MyRecipeBook.Exception;
 using MyRecipeBook.Exception.ExceptionsBase;
 
 namespace MyRecipeBook.Application.UseCases.User.Register;
@@ -13,18 +15,21 @@ public class RegisterUserAccountUseCase : IRegisterUserAccountUseCase
     private readonly IPasswordHasher _passwordHasher;
     private readonly IUserWriteOnlyRepository _userWriteOnlyRepository;
     private readonly IUnitOfWork _unitOfWork;
+    private readonly IUserReadOnlyRepository _userReadOnlyRepository;
     public RegisterUserAccountUseCase(
         IPasswordHasher passwordHasher, 
         IUserWriteOnlyRepository userWriteOnlyRepository, 
-        IUnitOfWork unitOfWork)
+        IUnitOfWork unitOfWork,
+        IUserReadOnlyRepository userReadOnlyRepository)
     {
         _passwordHasher = passwordHasher;
         _userWriteOnlyRepository = userWriteOnlyRepository;
         _unitOfWork = unitOfWork;
+        _userReadOnlyRepository = userReadOnlyRepository;
     }
     public async Task<ResponseRegisteredUserJSON> Execute(RequestRegisterUserAccauntsJSON request)
     {
-        ValidateAndTrowOnFailures(request);
+        await ValidateAndTrowOnFailures(request);
 
         var user = request.Adapt<Domain.Entities.User>();
         user.Password = _passwordHasher.HashPassword(request.Password);
@@ -39,10 +44,16 @@ public class RegisterUserAccountUseCase : IRegisterUserAccountUseCase
         };
     }
 
-    private void ValidateAndTrowOnFailures(RequestRegisterUserAccauntsJSON request)
+    private async Task ValidateAndTrowOnFailures(RequestRegisterUserAccauntsJSON request)
     {
         var validator = new RegisterUserAccountValidator();
         var result = validator.Validate(request);
+
+        var emailExist = await _userReadOnlyRepository.ExistActiveUserWithEmail(request.Email);
+        if (emailExist)
+        {
+            result.Errors.Add(new ValidationFailure(string.Empty,ResourceMessagesException.VALIDATION_EMAIL_ALREADY_EXIST));
+        }
 
         if (!result.IsValid)
         {
